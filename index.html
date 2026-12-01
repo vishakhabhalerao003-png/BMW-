@@ -21,7 +21,7 @@
 
 			.main-header {
 				width: 100%;
-				height: 105px;
+				height: 108px;
 				background-color: #242424;
 				color: white;
 				position: fixed;
@@ -31,14 +31,14 @@
 			}
 
 			.top-header {
-				height: 65px;
+				height: 88px;
 				position: relative;
 			}
 
 			.dealer-name {
 				position: absolute;
 				left: 120px;
-				top: px;
+				top: 0px;
 			}
 
 			.dealer-name h3 {
@@ -99,12 +99,13 @@
 			}
 
 			.navbar {
-				height: 75px;
-				padding-left: 120px;
-				padding-top: 14px;
+				height: 40px;
+				padding: 14px 0px 0px 180px;
+				position: relative;
+				background-color: #242424;
 			}
 
-			.navbar a {
+			.navbar a, .n {
 				color: white;
 				text-decoration: none;
 				font-size: 14px;
@@ -114,7 +115,173 @@
 			.navbar a:hover {
 				color: #aaa;
 			}
-			
+
+			.nav-item {
+				display: inline-block;
+				position: relative;
+			}
+
+			.nav-item::after {
+				content: "";
+				position: absolute;
+				left: 0px;
+				top: 100%;
+				width: 100%;
+				height: 10px;
+			}
+
+			.mega-menu {
+				display: none;
+				position: fixed;
+				top: 123px;
+				left: 0px;
+				width: 100%;
+				height: 490px;
+				background-color: #292929;
+				z-index: 10;
+			}
+
+			.nav-item:hover .mega-menu {
+				display: block;
+			}
+
+			.first-column {
+				width: 334px;
+				display: inline-block;
+				margin-left: 120px;
+				border-right: 1px solid #555;
+			}
+
+			.car-row {
+				position: relative;
+				height: 55px;
+				border-bottom: 1px solid #555;
+				padding: 2px 15px;
+			}
+
+			.car-row img {
+				width: 100px;
+				height: 45px;
+			}
+
+			.car-row span {
+				position: absolute;
+				right: 15px;
+				top: 12px;
+				color: #777;
+				font-size: 22px;
+			}
+
+			.second-column {
+				display: none;
+				position: absolute;
+				top: 0px;
+				left: 334px;
+				width: 330px;
+				z-index: 20;
+				background-color: #292929;
+			}
+
+			.car-row:hover .second-column {
+				display: block;
+			}
+
+			.option {
+				position: relative;
+				padding: 15px;
+				color: #aaa;
+				border-bottom: 1px solid #555;
+			}
+
+			.option:hover {
+				color: white;
+				background-color: #383838;
+			}
+
+			.details-panel {
+				display: none;
+				position: absolute;
+				top: 0px;
+				left: 100%;
+				width: 445px;
+				height: 400px;
+				padding: 30px;
+				background-color: #292929;
+				border-left: 1px solid #555;
+				z-index: 30;
+			}
+
+			.option:hover .details-panel {
+				display: block;
+			}
+
+			.details-panel img {
+				width: 100%;
+				height: 130px;
+			}
+
+			.details-panel h3 {
+				color: white;
+				font-size: 18px;
+			}
+
+			.details-panel h4 {
+				color: white;
+				font-size: 12px;
+			}
+
+			.details-panel a {
+				display: block;
+				color: white;
+				font-size: 14px;
+				margin: 8px 0px;
+			}
+
+			.details-panel .brochure {
+				background-color: white;
+				color: black;
+				width: 80px;
+				padding: 15px 10px;
+				margin-top: 20px;
+			}
+
+			.service-row {
+				height: 55px;
+				border-bottom: 1px solid #555;
+			}
+
+			.service-row .option {
+				height: 55px;
+				padding: 15px;
+				border-bottom: none;
+				font-size: 18px;
+			}
+
+			.services-menu {
+				height: 263px;
+			}
+
+			.services-menu .first-column {
+				height: 165px;
+			}
+
+			.services-menu .locate {
+				padding-top: 33px;
+			}
+
+			.locate {
+				text-align: right;
+				padding: 20px 9%;
+			}
+
+			.locate a {
+				display: inline-block;
+				width: 220px;
+				border: 2px solid white;
+				padding: 12px;
+				text-align: center;
+			}
+
 			a {
                 color: white;
                 text-decoration: none;
@@ -312,6 +479,11 @@
             .copyright div {
                 text-align: right;
             }
+			
+			.copyright div > a{
+                text-align: right;
+				border-right:12px
+            }
 
             .copyright a {
                 margin: 0 5px;
@@ -469,24 +641,108 @@
                 font-size: 23px;
 				padding:6px
             }
-			
+
 			.box {
-				position:fixed;
-				font-size:35px;
-				top:43%;
-				right:2px
+				position: fixed;
+				font-size: 35px;
+				top: 43%;
+				right: 2px;
+				width: 5%;
+				border: none;
+				background-color: transparent;
 			}
-			
-			.whatsapp:hover {
-				
+
+			#i {
+				position: fixed;
+				top: 33%;
+				right: 6%;
+				left: auto;
+				bottom: auto;
+				margin: 0;
+				width: 250px;
+				border: none;
+				background-color: transparent;
+				padding: 5px;
+			}
+
+			#i div {
+				text-align: center;
+			}
+
+			#i .item {
+				display: inline-block;
+				width: 30%;
+				margin: 3px 2px;
+			}
+
+			#i .item2 {
+				display:block;
+				width: 30%;
+				margin: auto;
+			}
+
+			#i .wide {
+				width: 58%;
+			}
+
+			#i figure {
+				background-color: white;
+				margin: 2px;
+				padding: 10px 8px;
+				border-radius: 10px;
+			}
+
+			#i .wide figure {
+				background-color: #1769d2;
+				color: white;
+				padding:12px
+			}
+
+			#i img {
+				width: 25px;
+				height: 25px;
+			}
+
+			#i figcaption {
+				font-size: 11px;
+				margin-top: 5px;
+				color:black
+			}
+
+			.box:hover {
+				color:blue;
+				background-color:transparent
 			}
 			
 			.whatsapp {
-				position:fixed;
-				width:35px;
-				bottom:2px;
-				right:2px
+				position: fixed;
+				width: 33px;
+				bottom: 2px;
+				right: 2px;
 			}
+
+			.whatsapp img {
+				width: 100%;
+			}
+
+			.w {
+				display: none;
+				position: fixed;
+				bottom: 5px;
+				right: 38px;
+				background-color: green;
+				color: white;
+				border-radius: 20px;
+				font-size: 13px;
+				width: 120px;
+				padding: 8px;
+				text-align: center;
+			}
+
+			.whatsapp:hover + .w {
+				display: block;
+			}
+
 		</style>
 	</head>
 	<body>
@@ -518,21 +774,458 @@
 
 			</div>
 
-
 			<nav class="navbar">
 
 				<a href="#top">Home</a>
-				<a href="">New Cars</a>
-				<a href="https://www.bmwusedcars.in/bavaria-motors">Pre-Owned Cars</a>
-				<a href="">Services</a>
-				<a href="">Finance & Offers</a>
-				<a href="">Explore</a>
-				<a href="">Contact Us</a>
-				<a href="https://www.bmw.in/en-in/sl/vehiclefinder/results?filters=%257B%2522IS_INSTALLMENT%2522%253Atrue%252C%2522PRODUCT_CATEGORY_TYPE%2522%253A%255B%2522LOAN%2522%255D%257D&buno=51411">Buy Now</a>
+
+				<div class="nav-item">
+
+					<div class="n">New Cars</div>
+
+					<div class="mega-menu">
+
+						<div class="first-column">
+
+							<div class="car-row">
+								<img src="https://www.bmw-bavariamotors.in/sites/default/files/2025-07/2gcnew-100_1.png">
+								<span>2</span>
+
+								<div class="second-column">
+
+									<div class="option">
+										The BMW 2 Series Gran Coupe
+										<img src="https://www.bmw-bavariamotors.in/sites/default/files/2025-07/2gcnew-100_1.png">
+										<div class="details-panel">
+											<img class="" src="https://www.bmw-bavariamotors.in/sites/default/files/2025-07/2gcnew-345x146.png">
+											<h3>The BMW 2 Series Gran Coupe</h3>
+											
+
+
+											<h4>Starting at ₹ 45,80,000*</h4>
+											<a href="https://www.bmw-bavariamotors.in/new-cars/2-series-2-Gran-Coupe"><i class="ri-arrow-drop-right-line"></i> Explore</a>
+											<a href="https://www.bmw-bavariamotors.in/test-drive?model=2-series-2-Gran-Coupe"><i class="ri-arrow-drop-right-line"></i> Book A Test Drive</a>
+											<a href="https://www.bmw-birdautomotive.in/sites/default/files/2025-07/The-New-2-Series-Gran-Coupe_Brochure_2025.pdf" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+							<div class="car-row">
+								<img src="https://www.bmw-bavariamotors.in/sites/default/files/2020-06/3-Series-min_0.png">
+								<span>3</span>
+
+								<div class="second-column">
+
+									<div class="option">
+										THE BMW 3 SERIES
+										<img src="https://www.bmw-bavariamotors.in/sites/default/files/2020-06/3-Series-min_0.png">
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2025-02/100x45.png">
+											<h3>THE BMW 3 SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+									
+									
+									<div class="option">
+										THE BMW 3 SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2024-11/M340i-100_2.png">
+											<h3>THE BMW 3 SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+							<div class="car-row">
+								<img src="https://www.bmw-bavariamotors.in/sites/default/files/2024-07/cosy-%285%29_100x45_0.png">
+								<span>5</span>
+
+								<div class="second-column">
+
+									<div class="option">
+										THE BMW 5 SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2024-07/cosy-%285%29_100x45_0.png">
+											<h3>THE BMW 5 SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+							<div class="car-row">
+								<img src="https://www.bmw-bavariamotors.in/sites/default/files/2026-09/G70_BMW%20740_90%20angle_3.png">
+								<span>7</span>
+
+								<div class="second-column">
+
+									<div class="option">
+										THE BMW 7 SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2026-09/G70_BMW%20740_90%20angle_3.png">
+											<h3>THE BMW 7 SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+							<div class="car-row">
+								<img src="https://www.bmw-bavariamotors.in/sites/default/files/2023-06/M2-100-45_0.png">
+								<span>M</span>
+
+								<div class="second-column">
+
+									<div class="option">
+										THE BMW M SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2024-11/100x45.png">
+											<h3>THE BMW M SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+									<div class="option">
+										THE BMW M SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2024-11/M340i-100_0.png">
+											<h3>THE BMW M SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+									<div class="option">
+										THE BMW M SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2026-05/2gcnew-100.png">
+											<h3>THE BMW M SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+									<div class="option">
+										THE BMW M SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2024-05/100x45.png">
+											<h3>THE BMW M SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+									<div class="option">
+										THE BMW M SERIES
+
+										<div class="details-panel">
+											<img src="https://www.bmw-bavariamotors.in/sites/default/files/2025-02/100x45_M5.png">
+											<h3>THE BMW M SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+							<div class="car-row">
+								<img src="https://www.bmw-bavariamotors.in/sites/default/files/2023-05/100x45_0.png">
+								<span>X</span>
+
+								<div class="second-column">
+
+									<div class="option">
+										THE BMW X1
+
+										<div class="details-panel">
+											<img src="IMAGES/bmwx1.png">
+											<h3>THE BMW X1</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+									<div class="option">
+										THE BMW X3
+
+										<div class="details-panel">
+											<img src="IMAGES/bmwx3.png">
+											<h3>THE BMW X3</h3>
+											<h4>Starting Price ₹ 69 90 000.00*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+									<div class="option">
+										THE BMW X5
+
+										<div class="details-panel">
+											<img src="IMAGES/bmwx5.png">
+											<h3>THE BMW X5</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+							<div class="car-row">
+								<img src="https://www.bmw-bavariamotors.in/sites/default/files/2024-03/100x45_ix50_0.png">
+								<span>i</span>
+
+								<div class="second-column">
+
+									<div class="option">
+										THE BMW i SERIES
+
+										<div class="details-panel">
+											<img src="IMAGES/bmwi.png">
+											<h3>THE BMW i SERIES</h3>
+											<h4>Starting Price ₹ XX*</h4>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Explore</a>
+											<a href=""><i class="ri-arrow-drop-right-line"></i>Book A Test Drive</a>
+											<a href="" class="brochure">
+												Download<br>Brochure
+											</a>
+										</div>
+									</div>
+
+								</div>
+							</div>
+
+						</div>
+
+						<div class="locate">
+							<a href="https://www.bmw-bavariamotors.in/find-us">LOCATE US</a>
+						</div>
+
+					</div>
+				</div>
+
+				<a href="https://www.bmwusedcars.in/bavaria-motors">
+					Pre-Owned Cars
+				</a>
+
+				<div class="nav-item">
+
+					<div class="n">Services</div>
+
+					<div class="mega-menu">
+
+						<div class="first-column">
+
+							<div class="service-row">
+								<div class="option">
+									Excellence Club
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Service Calculator
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Book A Service
+								</div>
+							</div>
+
+						</div>
+
+						<div class="locate">
+							<a href="https://www.bmw-bavariamotors.in/sites/default/files/2026-08/1680x756_1.jpg">LOCATE US</a>
+						</div>
+
+					</div>
+				</div>
+
+
+				<div class="nav-item">
+
+					<div class="n">Finance & Offers</div>
+
+					<div class="mega-menu">
+
+						<div class="first-column">
+
+							<div class="service-row">
+								<div class="option">
+									Excellence Club
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Service Calculator
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Book A Service
+								</div>
+							</div>
+
+						</div>
+
+						<div class="locate">
+							<a href="https://www.bmw-bavariamotors.in/sites/default/files/2026-08/1680x756_1.jpg">LOCATE US</a>
+						</div>
+
+					</div>
+				</div>
+				
+				<div class="nav-item">
+
+					<div class="n">Explore</div>
+
+					<div class="mega-menu">
+
+						<div class="first-column">
+
+							<div class="service-row">
+								<div class="option">
+									Excellence Club
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Service Calculator
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Book A Service
+								</div>
+							</div>
+
+						</div>
+
+						<div class="locate">
+							<a href="https://www.bmw-bavariamotors.in/sites/default/files/2026-08/1680x756_1.jpg">LOCATE US</a>
+						</div>
+
+					</div>
+				</div>
+				
+				<div class="nav-item">
+
+					<div class="n">Contact Us</div>
+
+
+					<div class="mega-menu">
+
+						<div class="first-column">
+
+							<div class="service-row">
+								<div class="option">
+									Excellence Club
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Service Calculator
+								</div>
+							</div>
+
+							<div class="service-row">
+								<div class="option">
+									Book A Service
+								</div>
+							</div>
+
+						</div>
+
+						<div class="locate">
+							<a href="https://www.bmw-bavariamotors.in/sites/default/files/2026-08/1680x756_1.jpg">LOCATE US</a>
+						</div>
+
+					</div>
+				</div>
+				
+				<a href="https://www.bmw.in/en-in/sl/vehiclefinder/results?filters=%257B%2522IS_INSTALLMENT%2522%253Atrue%252C%2522PRODUCT_CATEGORY_TYPE%2522%253A%255B%2522LOAN%2522%255D%257D&buno=51411">
+					Buy Now
+				</a>
 
 			</nav>
 
 		</header>
+		
 		<main>
 			<section class="hero">
                 <img src="https://www.bmw-bavariamotors.in/sites/default/files/2026-08/1680x756_1.jpg" alt="BMW on a scenic road">
@@ -758,11 +1451,87 @@
 		
 		<a href="#top" class="back-top"><i class="ri-arrow-up-wide-line"></i></a>
 		
-		<i class="ri-layout-grid-2-fill box"></i>
+		<button popovertargetaction="toggle" popovertarget="i" class="box" ><i class="ri-layout-grid-2-fill"></i></button>
 		
-		<a href="https://www.bmw-bavariamotors.in/new-cars/I-series-i5-LWB?utm_source=google&utm_medium=cpc&utm_campaign=24273210863&utm_adgroup=197600038302&utm_content=828118980675&utm_term=bmw%20i5%20price&matchtype=b&device=c&network=g&targetid=kwd-297956064947&loc_physical_ms=9152250&gad_source=1&gad_campaignid=24273210863&gbraid=0AAAAADNTw0SgsgPk7igvvIlW5U-2kPXWx&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo7F4XClWtQI3gLfpk48U1nqBBn4BXEwvn6-kBYX3mgCMCvvoM13TAxoCJOEQAvD_BwE">
-			<img class="whatsapp" src="IMAGES\whatsapp.png">
+		<div popover id="i">
+			<div>
+				<div class="item">
+					<a href="https://www.bmw.in/en-in/sl/stocklocator#/results?filters={%22IS_INSTALLMENT%22:true,%22PRODUCT_CATEGORY_TYPE%22:[%22LOAN%22]}&buno=44432">
+						<figure>
+							<img src="https://www.bmw-bavariamotors.in/sites/default/files/2021-08/shopping-cart.png">
+							<figcaption>Shop Online</figcaption>
+						</figure>
+					</a>
+				</div>
+							
+				<div class="item">
+					<figure>
+						<a href="https://www.bmw.in/en-in/sl/stocklocator#/results?filters={%22IS_INSTALLMENT%22:true,%22PRODUCT_CATEGORY_TYPE%22:[%22LOAN%22]}&buno=44432">
+							<img src="https://www.bmw-bavariamotors.in/themes/custom/bmw/images/offer.png">
+							
+							<figcaption>
+								Latest Offers
+							</figcaption>
+						</a>
+					</figure>
+				</div>
+				
+				<div class="item">
+					<a href="">
+						<figure>
+							<img src="https://www.bmw-bavariamotors.in/themes/custom/bmw/images/call_grey.png">
+							
+							<figcaption>
+								Call Back
+							</figcaption>
+						</figure>
+					</a>
+				</div>
+			</div>
+			
+			<div>
+				<div class="item wide">
+					<figure>
+						<img src="https://www.bmw-bavariamotors.in/themes/custom/bmw/images/test-drive1.png">
+						
+						<figcaption>
+							Book a Test Drive
+						</figcaption>
+					</figure>
+				</div>
+				
+				<div class="item">
+					<a href="https://www.bmw-bavariamotors.in/find-us">
+						<figure>
+							<img src="https://www.bmw-bavariamotors.in/themes/custom/bmw/images/location_666666.png">
+							
+							<figcaption>
+								Locate Us
+							</figcaption>
+						</figure>
+					</a>
+				</div>
+			</div>
+			
+			<div class="item2">
+				<a href="https://onlineappointment.bmw.in/">
+					<figure>
+						<img src="https://www.bmw-bavariamotors.in/themes/custom/bmw/images/service_666666.png">
+						
+						<figcaption>
+							Book a Service 
+						</figcaption>
+					</figure>
+				</a>
+			</div>
+		</div>
+		
+		<a class="whatsapp" href="https://www.bmw-bavariamotors.in/new-cars/I-series-i5-LWB?utm_source=google&utm_medium=cpc&utm_campaign=24273210863&utm_adgroup=197600038302&utm_content=828118980675&utm_term=bmw%20i5%20price&matchtype=b&device=c&network=g&targetid=kwd-297956064947&loc_physical_ms=9152250&gad_source=1&gad_campaignid=24273210863&gbraid=0AAAAADNTw0SgsgPk7igvvIlW5U-2kPXWx&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo7F4XClWtQI3gLfpk48U1nqBBn4BXEwvn6-kBYX3mgCMCvvoM13TAxoCJOEQAvD_BwE">
+			<img src="IMAGES\whatsapp.png">
 		</a>
-		
+
+		<div class="w">
+			Whatsapp <br> click to chat
+		</div>
 	</body>
 </html>
